@@ -15,7 +15,7 @@ func main() {
 
 	// Arrays
 	var bookings [50]string
-
+	fmt.Println(" ")
 	fmt.Println("Welcome to", conferenceName, "conference")
 	fmt.Println("We have a total of", conferenceTickets, "tickets and now we are left with", remainingTickets, "only")
 	// Another method
@@ -27,14 +27,16 @@ func main() {
 	var userTickets int // uint for +ve
 	// "&" is pointer/special var
 
-	fmt.Println("First name: ")
+	fmt.Println(" ")
+	fmt.Print("First name: ")
 	fmt.Scan(&firstName)
-	fmt.Println("Last name: ")
+	fmt.Print("Last name: ")
 	fmt.Scan(&lastName)
-	fmt.Println("Email ID: ")
+	fmt.Print("Email ID: ")
 	fmt.Scan(&email)
-	fmt.Println("How many Tickets: ")
+	fmt.Print("How many Tickets: ")
 	fmt.Scan(&userTickets)
+	fmt.Println(" ")
 
 	remainingTickets = remainingTickets - int(userTickets)
 	// Arrays
@@ -43,9 +45,9 @@ func main() {
 	//bookings = append(bookings, firstName + " " + lastName)
 
 	fmt.Printf("The whole array: %v\n", bookings)
-
 	fmt.Printf("Thank you %v %v for booking %v tickets. You will receive your tickets within 1hr on %v", firstName, lastName, userTickets, email)
 	fmt.Printf("Now we are left with %v tickets", remainingTickets)
+	fmt.Println(" ")
 
 	// %T is the type of the variable you are using
 
